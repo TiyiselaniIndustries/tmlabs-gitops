@@ -1,15 +1,15 @@
 parameters:
   blogapi:
     port_http: 8080
-    blogapi_image: "192.168.1.10:8080/tmlabs/blogapi:6b0ba15-24"
+    blogapi_image: "192.168.1.10:8080/tmlabs/blogapi:6b0ba15-25"
   chatservice:
     port_http: 8080
-    chatservice_image: "192.168.1.10:8080/tmlabs/chatservice:6b0ba15-24"
+    chatservice_image: "192.168.1.10:8080/tmlabs/chatservice:6b0ba15-25"
   gateway:
     port_http: 8080
-    gateway_image: "192.168.1.10:8080/tmlabs/gateway:6b0ba15-24"
+    gateway_image: "192.168.1.10:8080/tmlabs/gateway:6b0ba15-25"
   web:
-    web_image: "192.168.1.10:8080/tmlabs/web:6b0ba15-24"
+    web_image: "192.168.1.10:8080/tmlabs/web:6b0ba15-25"
 secrets:
   blogapi:
     tmlabs_db: ""
