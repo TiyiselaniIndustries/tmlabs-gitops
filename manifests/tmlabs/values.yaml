@@ -1,20 +1,23 @@
 parameters:
   blogapi:
     port_http: 8080
-    blogapi_image: "192.168.1.10:8080/tmlabs/blogapi:55ca0ca-20"
+    blogapi_image: "192.168.1.10:8080/tmlabs/blogapi:b85379c-21"
   chatservice:
     port_http: 8080
-    chatservice_image: "192.168.1.10:8080/tmlabs/chatservice:55ca0ca-20"
+    chatservice_image: "192.168.1.10:8080/tmlabs/chatservice:b85379c-21"
   gateway:
     port_http: 8080
-    gateway_image: "192.168.1.10:8080/tmlabs/gateway:55ca0ca-20"
+    gateway_image: "192.168.1.10:8080/tmlabs/gateway:b85379c-21"
   web:
-    web_image: "192.168.1.10:8080/tmlabs/web:55ca0ca-20"
+    web_image: "192.168.1.10:8080/tmlabs/web:b85379c-21"
 secrets:
   blogapi:
     tmlabs_db: ""
+    blog_sync_token: ""
   chatservice:
     tmlabs_db: ""
+    keycloak_admin_client_id: ""
+    keycloak_admin_client_secret: ""
   web:
     auth_secret: ""
     revalidate_secret: ""
@@ -35,6 +38,8 @@ config:
     OTEL_DOTNET_EXPERIMENTAL_OTLP_RETRY: "in_memory"
     ASPNETCORE_FORWARDEDHEADERS_ENABLED: "true"
     HTTP_PORTS: ""
+    keycloak_url: ""
+    keycloak_realm: ""
     OTEL_EXPORTER_OTLP_ENDPOINT: ""
     OTEL_EXPORTER_OTLP_PROTOCOL: "grpc"
     OTEL_SERVICE_NAME: "chatservice"

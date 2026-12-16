@@ -11,6 +11,8 @@ data:
   OTEL_DOTNET_EXPERIMENTAL_OTLP_RETRY: {{ tpl "{{ .Values.config.chatservice.OTEL_DOTNET_EXPERIMENTAL_OTLP_RETRY }}" . | quote }}
   ASPNETCORE_FORWARDEDHEADERS_ENABLED: {{ tpl "{{ .Values.config.chatservice.ASPNETCORE_FORWARDEDHEADERS_ENABLED }}" . | quote }}
   HTTP_PORTS: {{ tpl "{{ .Values.parameters.chatservice.port_http | int | toString }}" . | quote }}
+  Keycloak__Url: {{ tpl "{{ .Values.config.chatservice.keycloak_url }}" . | quote }}
+  Keycloak__Realm: {{ tpl "{{ .Values.config.chatservice.keycloak_realm }}" . | quote }}
   OTEL_EXPORTER_OTLP_ENDPOINT: {{ tpl "{{ .Values.config.chatservice.OTEL_EXPORTER_OTLP_ENDPOINT }}" . | quote }}
   OTEL_EXPORTER_OTLP_PROTOCOL: {{ tpl "{{ .Values.config.chatservice.OTEL_EXPORTER_OTLP_PROTOCOL }}" . | quote }}
   OTEL_SERVICE_NAME: {{ tpl "{{ .Values.config.chatservice.OTEL_SERVICE_NAME }}" . | quote }}
